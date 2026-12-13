@@ -164,6 +164,7 @@ class LevelCard extends StatelessWidget {
                     ),
                     const SizedBox(width: 12),
                     Expanded(
+                      flex: 3,
                       child: Text(
                         level.titleEn,
                         style: text.titleMedium?.copyWith(
@@ -173,11 +174,15 @@ class LevelCard extends StatelessWidget {
                     ),
                     const SizedBox(width: 8),
                     Flexible(
-                      child: ArabicText(
-                        level.titleAr,
-                        matn: true,
-                        size: 22,
-                        bold: true,
+                      flex: 2,
+                      child: Align(
+                        alignment: Alignment.centerRight,
+                        child: ArabicText(
+                          level.titleAr,
+                          matn: true,
+                          size: 22,
+                          bold: true,
+                        ),
                       ),
                     ),
                   ],
