@@ -1,0 +1,127 @@
+{
+  "courses": [
+    {
+      "id": "lamiyya",
+      "track": "Morphology (ṣarf)",
+      "levelLabel": "Ṣarf · Level 1",
+      "titleAr": "لَامِيَّةُ الْأَفْعَالِ",
+      "titleEn": "Lāmiyyat al-Afʿāl",
+      "author": "Ibn Mālik (d. 672 AH)",
+      "subtitle": "Master the patterns of the Arabic verb with Ibn Mālik's classic poem.",
+      "descriptionEn": "Ibn Mālik's poem on the morphology of the verb: the patterns of the past tense, how the present tense is formed, and the nouns built from verbs. Each lesson takes one or two verses, with full harakat, a translation, a clear explanation and a short quiz.",
+      "whatYouLearn": [
+        "Read and memorise the verses with correct harakat",
+        "Recognise the four patterns of the bare verb",
+        "Form the present tense of faʿula and faʿila verbs",
+        "Use the terms of ṣarf: fāʾ, ʿayn, lām, mujarrad"
+      ],
+      "featured": true,
+      "file": "lamiyya_afal.json",
+      "colors": [
+        "#7A3B1F",
+        "#C2702E"
+      ]
+    },
+    {
+      "id": "foundations",
+      "track": "Foundations",
+      "levelLabel": "Level 0",
+      "titleAr": "التَّمْهِيد",
+      "titleEn": "Foundations",
+      "author": "",
+      "subtitle": "Script, sounds and harakat before your first text.",
+      "descriptionEn": "Script, sounds, harakat and the first ideas you need before studying a grammar text.",
+      "whatYouLearn": [],
+      "file": null,
+      "colors": [
+        "#3E5C76",
+        "#748CAB"
+      ]
+    },
+    {
+      "id": "ajurrumiyya",
+      "track": "Grammar (naḥw)",
+      "levelLabel": "Naḥw · Level 1",
+      "titleAr": "الآجُرُّومِيَّة",
+      "titleEn": "Al-Ajurrumiyya",
+      "author": "Ibn Ājurrūm (d. 723 AH)",
+      "subtitle": "The classic first text of Arabic grammar.",
+      "descriptionEn": "The classic first grammar text by Ibn Ājurrūm. Learn what speech is, its three parts, and the heart of grammar: iʿrāb and its signs.",
+      "whatYouLearn": [
+        "Define kalām and its four conditions",
+        "Tell nouns, verbs and particles apart by their signs",
+        "Understand iʿrāb and its four kinds",
+        "Know where the ḍamma marks rafʿ"
+      ],
+      "file": "ajurrumiyya.json",
+      "colors": [
+        "#1F5E4E",
+        "#3B8B6E"
+      ]
+    },
+    {
+      "id": "mutammimat",
+      "track": "Grammar (naḥw)",
+      "levelLabel": "Naḥw · Level 2",
+      "titleAr": "مُتَمِّمَةُ الآجُرُّومِيَّة",
+      "titleEn": "Mutammimat al-Ajurrumiyya",
+      "author": "Al-Ḥaṭṭāb (d. 954 AH)",
+      "subtitle": "Completing the Ajurrumiyya.",
+      "descriptionEn": "Al-Ḥaṭṭāb's completion of the Ajurrumiyya, filling in the topics it leaves out.",
+      "whatYouLearn": [],
+      "file": null,
+      "colors": [
+        "#2F4858",
+        "#33658A"
+      ]
+    },
+    {
+      "id": "qatr",
+      "track": "Grammar (naḥw)",
+      "levelLabel": "Naḥw · Level 3",
+      "titleAr": "قَطْرُ النَّدَى",
+      "titleEn": "Qatr al-Nada",
+      "author": "Ibn Hishām (d. 761 AH)",
+      "subtitle": "Ibn Hishām's intermediate text.",
+      "descriptionEn": "Ibn Hishām's intermediate text.",
+      "whatYouLearn": [],
+      "file": null,
+      "colors": [
+        "#5B3758",
+        "#8E5572"
+      ]
+    },
+    {
+      "id": "shudhur",
+      "track": "Grammar (naḥw)",
+      "levelLabel": "Naḥw · Level 4",
+      "titleAr": "شُذُورُ الذَّهَب",
+      "titleEn": "Shudhur al-Dhahab",
+      "author": "Ibn Hishām (d. 761 AH)",
+      "subtitle": "Ibn Hishām's upper-intermediate text.",
+      "descriptionEn": "Ibn Hishām's upper-intermediate text.",
+      "whatYouLearn": [],
+      "file": null,
+      "colors": [
+        "#8A6D1E",
+        "#B8962E"
+      ]
+    },
+    {
+      "id": "alfiyya",
+      "track": "Grammar (naḥw)",
+      "levelLabel": "Naḥw · Level 5",
+      "titleAr": "الأَلْفِيَّة",
+      "titleEn": "Alfiyya with Ibn Aqil",
+      "author": "Ibn Mālik, comm. Ibn ʿAqīl",
+      "subtitle": "The thousand-line poem with its classic commentary.",
+      "descriptionEn": "Ibn Mālik's thousand-line poem with the commentary of Ibn ʿAqīl.",
+      "whatYouLearn": [],
+      "file": null,
+      "colors": [
+        "#22333B",
+        "#5E503F"
+      ]
+    }
+  ]
+}

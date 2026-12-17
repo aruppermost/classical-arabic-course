@@ -1,6 +1,15 @@
 {
   "sources": [
     {
+      "id": "lamiyya",
+      "titleAr": "لَامِيَّةُ الْأَفْعَالِ",
+      "titleEn": "Lāmiyyat al-Afʿāl",
+      "author": "Jamal al-Din Muhammad ibn Abd Allah ibn Malik al-Ta'i (d. 672 AH / 1274 CE)",
+      "status": "Public domain: the author died about 750 years ago.",
+      "whatWeUse": "The words of the verses only. Harakat, section and lesson titles, translations, explanations, examples and quizzes were written for this app.",
+      "whatWeDoNotUse": "No modern editor's headings, added harakat, footnotes, page layout or commentary are copied. The verses should be checked against a printed edition."
+    },
+    {
       "id": "ajurrumiyya",
       "titleAr": "المُقَدِّمَة الآجُرُّومِيَّة",
       "titleEn": "Al-Muqaddima al-Ajurrumiyya",
@@ -11,7 +20,17 @@
     }
   ],
   "fonts": [
-    {"name": "Amiri", "use": "Classical text (matn)", "license": "SIL Open Font License 1.1", "copyright": "Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri)"},
-    {"name": "Noto Naskh Arabic", "use": "Arabic in explanations and quizzes", "license": "SIL Open Font License 1.1", "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)"}
+    {
+      "name": "Amiri",
+      "use": "Classical text (matn)",
+      "license": "SIL Open Font License 1.1",
+      "copyright": "Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri)"
+    },
+    {
+      "name": "Noto Naskh Arabic",
+      "use": "Arabic in explanations and quizzes",
+      "license": "SIL Open Font License 1.1",
+      "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)"
+    }
   ]
 }

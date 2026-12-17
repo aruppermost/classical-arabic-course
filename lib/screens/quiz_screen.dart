@@ -6,17 +6,17 @@ import '../data/app_state.dart';
 import '../data/models.dart';
 import '../widgets/arabic.dart';
 import '../widgets/common.dart';
-import 'lesson_screen.dart';
+import 'certificate_screen.dart';
 
 class QuizScreen extends StatefulWidget {
   const QuizScreen({
     super.key,
-    required this.level,
+    required this.course,
     required this.index,
     this.shuffle = true,
   });
 
-  final Level level;
+  final Course course;
   final int index;
 
   /// Shuffle answer order on each attempt. Tests turn this off.
@@ -34,7 +34,7 @@ class _QuizScreenState extends State<QuizScreen> {
   bool _finished = false;
   bool _passed = false;
 
-  Lesson get _lesson => widget.level.lessons[widget.index];
+  Lesson get _lesson => widget.course.lessons[widget.index];
 
   @override
   void initState() {
@@ -154,7 +154,8 @@ class _QuizScreenState extends State<QuizScreen> {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
     final total = _lesson.quiz.length;
-    final hasNext = widget.index < widget.level.lessons.length - 1;
+    final hasNext = widget.index < widget.course.lessons.length - 1;
+    final courseDone = AppScope.of(context).isCourseComplete(widget.course);
     return PageBody(
       maxWidth: 560,
       children: [
@@ -189,14 +190,15 @@ class _QuizScreenState extends State<QuizScreen> {
           ),
         ],
         const SizedBox(height: 28),
-        if (_passed && hasNext)
+        if (_passed && courseDone)
+          FilledButton.icon(
+            icon: const Icon(Icons.workspace_premium),
+            onPressed: () => openCertificate(context, widget.course),
+            label: const Text('Get your certificate'),
+          )
+        else if (_passed && hasNext)
           FilledButton(
-            onPressed: () => Navigator.of(context).pushReplacement(
-              MaterialPageRoute(
-                builder: (_) =>
-                    LessonScreen(level: widget.level, index: widget.index + 1),
-              ),
-            ),
+            onPressed: () => Navigator.of(context).pop('next'),
             child: const Text('Next lesson'),
           ),
         const SizedBox(height: 10),

@@ -7,12 +7,14 @@ import 'models.dart';
 /// Loads all course content from the bundled JSON files.
 class CourseContent {
   CourseContent({
-    required this.levels,
+    required this.courses,
     required this.sources,
     required this.fonts,
   });
 
-  final List<Level> levels;
+  Course course(String id) => courses.firstWhere((c) => c.id == id);
+
+  final List<Course> courses;
   final List<SourceRecord> sources;
   final List<FontCredit> fonts;
 
@@ -23,23 +25,23 @@ class CourseContent {
     Future<Map<String, dynamic>> readJson(String name) async =>
         jsonDecode(await b.loadString('$_base/$name')) as Map<String, dynamic>;
 
-    final index = await readJson('levels.json');
-    final levels = <Level>[];
-    for (final raw in (index['levels'] as List).cast<Map<String, dynamic>>()) {
+    final index = await readJson('courses.json');
+    final courses = <Course>[];
+    for (final raw in (index['courses'] as List).cast<Map<String, dynamic>>()) {
       final file = raw['file'] as String?;
-      var lessons = <Lesson>[];
+      var sections = <CourseSection>[];
       if (file != null) {
         final data = await readJson(file);
-        lessons = (data['lessons'] as List)
-            .map((e) => Lesson.fromJson(e as Map<String, dynamic>))
+        sections = (data['sections'] as List)
+            .map((e) => CourseSection.fromJson(e as Map<String, dynamic>))
             .toList();
       }
-      levels.add(Level.fromJson(raw, lessons));
+      courses.add(Course.fromJson(raw, sections));
     }
 
     final src = await readJson('sources.json');
     return CourseContent(
-      levels: levels,
+      courses: courses,
       sources: (src['sources'] as List)
           .map((e) => SourceRecord.fromJson(e as Map<String, dynamic>))
           .toList(),

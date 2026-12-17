@@ -1,0 +1,150 @@
+{
+  "courseId": "lamiyya",
+  "sourceId": "lamiyya",
+  "sections": [
+    {
+      "titleAr": "الْمُقَدِّمَة",
+      "titleEn": "The opening of the poem",
+      "lessons": [
+        {
+          "id": "lam-01",
+          "titleAr": "الْحَمْدُ وَالصَّلَاةُ",
+          "titleEn": "Praise and blessings (verses 1–2)",
+          "minutes": 10,
+          "matn": [
+            {"ar": "الْحَمْدُ لِلَّهِ لَا أَبْغِي بِهِ بَدَلَا", "ar2": "حَمْدًا يُبَلِّغُ مِنْ رِضْوَانِهِ الْأَمَلَا", "en": "Praise be to Allah, for which I seek no substitute: a praise that brings one to the hope of His good pleasure."},
+            {"ar": "ثُمَّ الصَّلَاةُ عَلَى خَيْرِ الْوَرَى وَعَلَى", "ar2": "سَادَاتِنَا آلِهِ وَصَحْبِهِ الْفُضَلَا", "en": "Then blessings upon the best of creation, and upon our masters, his family and his virtuous Companions."}
+          ],
+          "explanation": [
+            "Lāmiyyat al-Afʿāl is a poem by Ibn Mālik (d. 672 AH), the author of the famous Alfiyya. It teaches ṣarf of the verb (taṣrīf al-afʿāl): its patterns, its present tense forms, its verbal nouns and the nouns derived from it.",
+            "It is called the Lāmiyya because every verse ends in the letter lām. The letter a poem rhymes on is called its rawī. Read the last word of each verse: بَدَلَا، الْأَمَلَا، الْفُضَلَا.",
+            "The alif written after that lām is alif al-iṭlāq: the last vowel is stretched for the rhyme, and the stretch is written as an alif.",
+            "The poem is in the basīṭ meter. Each half-verse runs: mustafʿilun fāʿilun mustafʿilun faʿilun. Memorising the verses is easier once you hear this rhythm.",
+            "Like most classical works, it opens by praising Allah (al-ḥamdala) and asking blessings upon the Prophet ﷺ, his family and his Companions."
+          ],
+          "terms": [
+            {"ar": "اللَّامِيَّة", "en": "a poem rhyming on lām"},
+            {"ar": "الرَّوِيّ", "en": "the rhyme letter of a poem"},
+            {"ar": "أَلِفُ الْإِطْلَاق", "en": "the alif that lengthens the final vowel for the rhyme"},
+            {"ar": "الْبَسِيط", "en": "the basīṭ meter"},
+            {"ar": "تَصْرِيفُ الْأَفْعَال", "en": "the morphology of verbs"}
+          ],
+          "examples": [
+            {"ar": "بَدَلَا", "en": "a substitute", "note": "Ends in the rawī lām, followed by alif al-iṭlāq."},
+            {"ar": "الْأَمَلَا", "en": "the hope", "note": "Same rhyme: lām with alif al-iṭlāq."}
+          ],
+          "quiz": [
+            {"prompt": "Who wrote Lāmiyyat al-Afʿāl?", "options": ["Ibn Ajurrum", "Ibn Mālik", "Ibn Hishām", "Ibn ʿAqīl"], "answer": 1, "explanation": "Ibn Mālik (d. 672 AH), who also wrote the Alfiyya."},
+            {"prompt": "Why is the poem called the Lāmiyya?", "options": ["It begins with lām", "Every verse ends in lām", "It has a hundred verses", "It is about the lām of command"], "answer": 1, "explanation": "Its rhyme letter (rawī) is lām."},
+            {"prompt": "What is the alif at the end of this word?", "arabic": "بَدَلَا", "options": ["The alif of the dual", "Alif al-iṭlāq", "Tanwīn written as alif", "A root letter"], "answer": 1, "explanation": "It lengthens the final fatḥa for the rhyme."},
+            {"prompt": "Which meter is the poem in?", "options": ["Al-rajaz", "Al-ṭawīl", "Al-basīṭ", "Al-kāmil"], "answer": 2, "explanation": "Mustafʿilun fāʿilun mustafʿilun faʿilun."}
+          ]
+        },
+        {
+          "id": "lam-02",
+          "titleAr": "فَضْلُ عِلْمِ التَّصْرِيفِ",
+          "titleEn": "Why study the verb? (verses 3–4)",
+          "minutes": 10,
+          "matn": [
+            {"ar": "وَبَعْدُ فَالْفِعْلُ مَنْ يُحْكِمْ تَصَرُّفَهُ", "ar2": "يَحُزْ مِنَ اللُّغَةِ الْأَبْوَابَ وَالسُّبُلَا", "en": "To proceed: whoever masters how the verb changes its forms gains, of the language, its doors and its paths."},
+            {"ar": "فَهَاكَ نَظْمًا مُحِيطًا بِالْمُهِمِّ وَقَدْ", "ar2": "يَحْوِي التَّفَاصِيلَ مَنْ يَسْتَحْضِرُ الْجُمَلَا", "en": "So here is a poem that covers what is important; and whoever keeps the general rules in mind may take in the details."}
+          ],
+          "explanation": [
+            "Ibn Mālik explains why the verb deserves a whole poem. Most Arabic words go back to verbs and the patterns built from them. If you know how a verb changes (its taṣarruf), you hold the key to a huge part of the vocabulary.",
+            "In verse 4 he describes his method. He does not list every detail. He gives the important general rules (al-jumal), and a student who keeps those rules in mind can work out the details.",
+            "A link to the Ajurrumiyya: مَنْ here is a conditional particle, so it puts two verbs in jazm. يُحْكِمْ is the condition and يَحُزْ is its answer. That is why both end in sukūn."
+          ],
+          "terms": [
+            {"ar": "التَّصَرُّف", "en": "how a word changes its forms"},
+            {"ar": "الْمُهِمّ", "en": "what is important"},
+            {"ar": "الْجُمَل", "en": "general rules, summaries"},
+            {"ar": "التَّفَاصِيل", "en": "details"}
+          ],
+          "examples": [
+            {"ar": "مَنْ يُحْكِمْ ... يَحُزْ", "en": "whoever masters ... gains", "note": "Both verbs are in jazm because of the conditional مَنْ."}
+          ],
+          "quiz": [
+            {"prompt": "According to verse 3, what does someone who masters the verb gain?", "options": ["Wealth", "The doors and paths of the language", "Knowledge of poetry only", "The rules of i'rāb"], "answer": 1, "explanation": "يَحُزْ مِنَ اللُّغَةِ الْأَبْوَابَ وَالسُّبُلَا."},
+            {"prompt": "Why does يَحُزْ end in sukūn?", "options": ["It is a past verb", "It is the answer of the conditional مَنْ, so it is in jazm", "It is a command", "Because of the rhyme"], "answer": 1, "explanation": "مَنْ puts both the condition (يُحْكِمْ) and its answer (يَحُزْ) in jazm."},
+            {"prompt": "What does الْجُمَل mean in verse 4?", "options": ["Sentences", "Camels", "General rules", "Verses"], "answer": 2, "explanation": "Keep the general rules in mind and the details follow."},
+            {"prompt": "What does Ibn Mālik promise the poem covers?", "options": ["Every detail", "What is important", "Only irregular verbs", "Nouns only"], "answer": 1, "explanation": "نَظْمًا مُحِيطًا بِالْمُهِمِّ: a poem that covers what is important."}
+          ]
+        }
+      ]
+    },
+    {
+      "titleAr": "أَبْنِيَةُ الْفِعْلِ الْمُجَرَّدِ",
+      "titleEn": "The patterns of the bare verb",
+      "lessons": [
+        {
+          "id": "lam-03",
+          "titleAr": "أَوْزَانُ الْفِعْلِ الْمُجَرَّدِ",
+          "titleEn": "The four patterns of the bare verb (verse 5)",
+          "minutes": 15,
+          "matn": [
+            {"ar": "بِفَعْلَلَ الْفِعْلُ ذُو التَّجْرِيدِ أَوْ فَعُلَا", "ar2": "يَأْتِي وَمَكْسُورَ عَيْنٍ أَوْ عَلَى فَعَلَا", "en": "The bare verb comes on faʿlala, or faʿula, or with a kasra on its ʿayn, or on faʿala."}
+          ],
+          "explanation": [
+            "A bare verb (al-fiʿl al-mujarrad) is one whose past tense has only root letters, with no added letters. In this lesson we meet all of its past tense patterns.",
+            "Grammarians use the letters ف ع ل to stand for the root letters. The first root letter is called the fāʾ, the second the ʿayn and the third the lām.",
+            "The bare verb with four root letters has one pattern: faʿlala, as in دَحْرَجَ (to roll) and زَلْزَلَ (to shake).",
+            "The bare verb with three root letters has three patterns. They differ only in the vowel on the ʿayn: faʿala (نَصَرَ، ضَرَبَ، فَتَحَ), faʿila (عَلِمَ، فَرِحَ) and faʿula (كَرُمَ، حَسُنَ).",
+            "Ibn Mālik describes faʿila as 'with a kasra on its ʿayn' (مَكْسُورَ عَيْنٍ), because the word فَعِلَ would not fit the meter."
+          ],
+          "terms": [
+            {"ar": "الْفِعْلُ الْمُجَرَّد", "en": "bare verb: only root letters"},
+            {"ar": "الْفَاء، الْعَيْن، اللَّام", "en": "first, second and third root letters"},
+            {"ar": "الثُّلَاثِيّ", "en": "three-letter (verb)"},
+            {"ar": "الرُّبَاعِيّ", "en": "four-letter (verb)"}
+          ],
+          "examples": [
+            {"ar": "دَحْرَجَ", "en": "he rolled", "note": "Four root letters: faʿlala."},
+            {"ar": "نَصَرَ", "en": "he helped", "note": "Three root letters, fatḥa on the ʿayn: faʿala."},
+            {"ar": "عَلِمَ", "en": "he knew", "note": "Kasra on the ʿayn: faʿila."},
+            {"ar": "كَرُمَ", "en": "he was noble", "note": "Ḍamma on the ʿayn: faʿula."}
+          ],
+          "quiz": [
+            {"prompt": "How many past tense patterns does the bare verb have in total?", "options": ["Two", "Three", "Four", "Six"], "answer": 2, "explanation": "Faʿlala for four letters, and faʿala, faʿila, faʿula for three letters."},
+            {"prompt": "What is the pattern of this verb?", "arabic": "كَرُمَ", "options": ["Faʿala", "Faʿila", "Faʿula", "Faʿlala"], "answer": 2, "explanation": "There is a ḍamma on the ʿayn (the rā')."},
+            {"prompt": "What is the pattern of this verb?", "arabic": "دَحْرَجَ", "options": ["Faʿala", "Faʿlala", "Faʿula", "It is not a bare verb"], "answer": 1, "explanation": "It has four root letters and no added letters."},
+            {"prompt": "Which letter's vowel tells the three-letter patterns apart?", "options": ["The fāʾ", "The ʿayn", "The lām", "None"], "answer": 1, "explanation": "The fāʾ always has fatḥa in these past patterns; only the ʿayn changes."}
+          ]
+        },
+        {
+          "id": "lam-04",
+          "titleAr": "مُضَارِعُ فَعُلَ وَفَعِلَ",
+          "titleEn": "The present tense of faʿula and faʿila (verse 6)",
+          "minutes": 15,
+          "matn": [
+            {"ar": "وَالضَّمَّ مِنْ فَعُلَ الْزَمْ فِي الْمُضَارِعِ وَافْـ", "ar2": "ـتَحْ مَوْضِعَ الْكَسْرِ فِي الْمَبْنِيِّ مِنْ فَعِلَا", "en": "Keep the ḍamma of faʿula in the present tense; and put a fatḥa in place of the kasra in what is built from faʿila."}
+          ],
+          "explanation": [
+            "Now Ibn Mālik turns to the present tense (al-muḍāriʿ). The question is always the same: which vowel goes on the ʿayn in the present?",
+            "Faʿula always keeps its ḍamma: its present is yafʿulu. Examples: كَرُمَ يَكْرُمُ and حَسُنَ يَحْسُنُ. There are no exceptions, which is why he says 'keep' (الْزَمْ).",
+            "Faʿila changes its kasra to a fatḥa: its present is yafʿalu. Examples: عَلِمَ يَعْلَمُ and فَرِحَ يَفْرَحُ.",
+            "A small group of faʿila verbs also allow a kasra in the present, such as حَسِبَ يَحْسِبُ or يَحْسَبُ. Ibn Mālik lists them in the next verses, which will be added in the following lessons.",
+            "Notice the split word in the verse: وَافْـ / ـتَحْ. The word اِفْتَحْ is divided between the two halves of the verse to keep the meter."
+          ],
+          "terms": [
+            {"ar": "الْمُضَارِع", "en": "the present tense verb"},
+            {"ar": "يَفْعُلُ", "en": "present with ḍamma on the ʿayn"},
+            {"ar": "يَفْعَلُ", "en": "present with fatḥa on the ʿayn"},
+            {"ar": "الْمَبْنِيّ مِنْ", "en": "what is built from (a pattern)"}
+          ],
+          "examples": [
+            {"ar": "كَرُمَ يَكْرُمُ", "en": "to be noble", "note": "Faʿula → yafʿulu: the ḍamma stays."},
+            {"ar": "حَسُنَ يَحْسُنُ", "en": "to be good", "note": "Faʿula → yafʿulu."},
+            {"ar": "عَلِمَ يَعْلَمُ", "en": "to know", "note": "Faʿila → yafʿalu: kasra becomes fatḥa."},
+            {"ar": "فَرِحَ يَفْرَحُ", "en": "to be glad", "note": "Faʿila → yafʿalu."}
+          ],
+          "quiz": [
+            {"prompt": "What is the present tense of كَرُمَ?", "options": ["يَكْرَمُ", "يَكْرِمُ", "يَكْرُمُ", "يُكْرِمُ"], "answer": 2, "explanation": "Faʿula always takes yafʿulu."},
+            {"prompt": "What is the present tense of عَلِمَ?", "options": ["يَعْلَمُ", "يَعْلِمُ", "يَعْلُمُ", "يُعْلِمُ"], "answer": 0, "explanation": "Faʿila normally takes yafʿalu."},
+            {"prompt": "In the present of faʿula, the ʿayn takes:", "options": ["Always a ḍamma", "Always a fatḥa", "A kasra", "Either fatḥa or kasra"], "answer": 0, "explanation": "وَالضَّمَّ مِنْ فَعُلَ الْزَمْ."},
+            {"prompt": "What does وَافْتَحْ مَوْضِعَ الْكَسْرِ tell us about faʿila?", "options": ["Its past tense takes a fatḥa", "In its present, the kasra becomes a fatḥa", "It has no present tense", "Its present takes a ḍamma"], "answer": 1, "explanation": "عَلِمَ → يَعْلَمُ."}
+          ]
+        }
+      ]
+    }
+  ]
+}

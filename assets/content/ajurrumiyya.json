@@ -1,0 +1,590 @@
+{
+  "courseId": "ajurrumiyya",
+  "sourceId": "ajurrumiyya",
+  "sections": [
+    {
+      "titleAr": "الْكَلَامُ وَأَقْسَامُهُ",
+      "titleEn": "Speech and its parts",
+      "lessons": [
+        {
+          "id": "l1-01",
+          "titleAr": "تَعْرِيفُ الْكَلَامِ",
+          "titleEn": "What is speech (al-kalām)?",
+          "matn": [
+            {
+              "ar": "الْكَلَامُ هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ.",
+              "en": "Speech is the uttered expression that is composed, conveys a complete meaning, and is by convention."
+            }
+          ],
+          "explanation": [
+            "Ibn Ajurrum opens with the subject of grammar itself: speech (al-kalām). He defines it with four conditions. Something counts as kalām only if all four are present.",
+            "1. Al-lafẓ (uttered): it is a sound made of letters. Writing, gestures and signs are not kalām in this technical sense.",
+            "2. Al-murakkab (composed): it is made of two or more words, either actually or by implication. A single word on its own is not kalām.",
+            "3. Al-mufīd (meaningful): it gives a complete meaning that the listener can rest on, without waiting for more.",
+            "4. Bil-waḍʿ (by convention): it follows the conventions of the Arabic language. Some commentators explain it instead as 'said intentionally', so that the words of someone asleep do not count. Both readings are well known."
+          ],
+          "terms": [
+            {
+              "ar": "اللَّفْظ",
+              "en": "uttered sound made of letters"
+            },
+            {
+              "ar": "الْمُرَكَّب",
+              "en": "composed of two or more words"
+            },
+            {
+              "ar": "الْمُفِيد",
+              "en": "conveying a complete meaning"
+            },
+            {
+              "ar": "الْوَضْع",
+              "en": "Arabic convention (or: intention)"
+            }
+          ],
+          "examples": [
+            {
+              "ar": "قَامَ زَيْدٌ",
+              "en": "Zayd stood.",
+              "note": "Kalām: uttered, composed, complete in meaning, Arabic."
+            },
+            {
+              "ar": "إِنْ قَامَ زَيْدٌ",
+              "en": "If Zayd stood...",
+              "note": "Not kalām: the listener waits for the rest, so it is not mufīd."
+            },
+            {
+              "ar": "زَيْدٌ",
+              "en": "Zayd",
+              "note": "Not kalām: a single word, so it is not murakkab."
+            }
+          ],
+          "quiz": [
+            {
+              "prompt": "How many conditions are in Ibn Ajurrum's definition of kalām?",
+              "options": [
+                "Two",
+                "Three",
+                "Four",
+                "Five"
+              ],
+              "answer": 2,
+              "explanation": "Lafẓ, murakkab, mufīd and bil-waḍʿ: four conditions."
+            },
+            {
+              "prompt": "Is this kalām?",
+              "arabic": "إِنْ قَامَ زَيْدٌ",
+              "options": [
+                "Yes",
+                "No, because it is not complete in meaning (mufīd)",
+                "No, because it is not uttered (lafẓ)",
+                "No, because it is a single word"
+              ],
+              "answer": 1,
+              "explanation": "After 'if Zayd stood' the listener waits for the result, so the meaning is incomplete."
+            },
+            {
+              "prompt": "The single word زَيْدٌ on its own fails which condition?",
+              "options": [
+                "Al-lafẓ",
+                "Al-murakkab",
+                "Bil-waḍʿ",
+                "None, it is kalām"
+              ],
+              "answer": 1,
+              "explanation": "Kalām must be composed of two or more words."
+            },
+            {
+              "prompt": "A gesture with the hand that is fully understood fails which condition?",
+              "options": [
+                "Al-lafẓ",
+                "Al-mufīd",
+                "Al-murakkab only",
+                "None, it is kalām"
+              ],
+              "answer": 0,
+              "explanation": "A gesture is not a sound made of letters, so it is not lafẓ."
+            }
+          ],
+          "minutes": 10
+        },
+        {
+          "id": "l1-02",
+          "titleAr": "أَقْسَامُ الْكَلَامِ وَعَلَامَاتُ الِاسْمِ",
+          "titleEn": "The three parts of speech and the signs of the noun",
+          "matn": [
+            {
+              "ar": "وَأَقْسَامُهُ ثَلَاثَةٌ: اسْمٌ، وَفِعْلٌ، وَحَرْفٌ جَاءَ لِمَعْنًى.",
+              "en": "Its parts are three: noun, verb, and particle that comes for a meaning."
+            },
+            {
+              "ar": "فَالِاسْمُ يُعْرَفُ بِالْخَفْضِ، وَالتَّنْوِينِ، وَدُخُولِ الْأَلِفِ وَاللَّامِ،",
+              "en": "The noun is recognised by the genitive (khafḍ), by tanwīn, by taking alif-lām (al-),"
+            },
+            {
+              "ar": "وَحُرُوفِ الْخَفْضِ، وَهِيَ: مِنْ، وَإِلَى، وَعَنْ، وَعَلَى، وَفِي، وَرُبَّ، وَالْبَاءُ، وَالْكَافُ، وَاللَّامُ،",
+              "en": "and by the genitive particles, which are: min, ilā, ʿan, ʿalā, fī, rubba, bā', kāf and lām,"
+            },
+            {
+              "ar": "وَحُرُوفِ الْقَسَمِ، وَهِيَ: الْوَاوُ، وَالْبَاءُ، وَالتَّاءُ.",
+              "en": "and by the particles of oath, which are: wāw, bā' and tā'."
+            }
+          ],
+          "explanation": [
+            "Every Arabic word is one of three kinds: a noun (ism), a verb (fiʿl), or a particle (ḥarf). Ibn Ajurrum describes the particle as one that 'comes for a meaning', to separate it from the letters of the alphabet, which are also called ḥurūf.",
+            "He then gives signs that tell you a word is a noun. One sign is enough.",
+            "Khafḍ: the word is in the genitive, as in بِزَيْدٍ. Ibn Ajurrum uses the term khafḍ; many other grammarians call it jarr. They mean the same thing.",
+            "Tanwīn: the word ends in a nūn sound that is not written, as in زَيْدٌ or كِتَابًا.",
+            "Al-: the word can take the definite article, as in الرَّجُلُ.",
+            "Genitive particles and oath particles: only nouns come after them, as in مِنَ الْبَيْتِ and وَاللَّهِ."
+          ],
+          "terms": [
+            {
+              "ar": "الِاسْم",
+              "en": "noun"
+            },
+            {
+              "ar": "الْفِعْل",
+              "en": "verb"
+            },
+            {
+              "ar": "الْحَرْف",
+              "en": "particle"
+            },
+            {
+              "ar": "الْخَفْض",
+              "en": "genitive (also called jarr)"
+            },
+            {
+              "ar": "التَّنْوِين",
+              "en": "tanwīn, the unwritten final n sound"
+            }
+          ],
+          "examples": [
+            {
+              "ar": "مَرَرْتُ بِزَيْدٍ",
+              "en": "I passed by Zayd.",
+              "note": "زَيْدٍ is a noun: it is in khafḍ, has tanwīn, and follows a genitive particle."
+            },
+            {
+              "ar": "الْكِتَابُ",
+              "en": "the book",
+              "note": "A noun, because it takes al-."
+            },
+            {
+              "ar": "وَاللَّهِ",
+              "en": "By Allah!",
+              "note": "The wāw of oath is followed only by a noun."
+            }
+          ],
+          "quiz": [
+            {
+              "prompt": "Which of these is a sign of the noun?",
+              "options": [
+                "Qad",
+                "The sīn of the future",
+                "Tanwīn",
+                "The feminine tā' with sukūn"
+              ],
+              "answer": 2,
+              "explanation": "Tanwīn is a sign of the noun. The other three are signs of the verb."
+            },
+            {
+              "prompt": "What are the particles of oath in the Ajurrumiyya?",
+              "options": [
+                "Wāw, bā', tā'",
+                "Min, ilā, ʿan",
+                "Bā', kāf, lām",
+                "Qad, sīn, sawfa"
+              ],
+              "answer": 0,
+              "explanation": "وَاللَّهِ، بِاللَّهِ، تَاللَّهِ."
+            },
+            {
+              "prompt": "How many signs of the noun does الْمَسْجِدِ have here?",
+              "arabic": "خَرَجْتُ مِنَ الْمَسْجِدِ",
+              "options": [
+                "One",
+                "Two",
+                "Three",
+                "Four"
+              ],
+              "answer": 2,
+              "explanation": "It has al-, it is in khafḍ, and it follows a genitive particle (min). It has no tanwīn because of al-."
+            },
+            {
+              "prompt": "Why does Ibn Ajurrum say the particle 'comes for a meaning'?",
+              "options": [
+                "To show it is a kind of verb",
+                "To separate it from the letters of the alphabet",
+                "To show it always has tanwīn",
+                "To show it can take al-"
+              ],
+              "answer": 1,
+              "explanation": "The letters of the alphabet are also called ḥurūf, but they carry no meaning on their own."
+            }
+          ],
+          "minutes": 10
+        },
+        {
+          "id": "l1-03",
+          "titleAr": "عَلَامَاتُ الْفِعْلِ وَالْحَرْفِ",
+          "titleEn": "The signs of the verb and the particle",
+          "matn": [
+            {
+              "ar": "وَالْفِعْلُ يُعْرَفُ بِقَدْ، وَالسِّينِ، وَسَوْفَ، وَتَاءِ التَّأْنِيثِ السَّاكِنَةِ.",
+              "en": "The verb is recognised by qad, the sīn, sawfa, and the feminine tā' with sukūn."
+            },
+            {
+              "ar": "وَالْحَرْفُ مَا لَا يَصْلُحُ مَعَهُ دَلِيلُ الِاسْمِ وَلَا دَلِيلُ الْفِعْلِ.",
+              "en": "The particle is that which accepts neither a sign of the noun nor a sign of the verb."
+            }
+          ],
+          "explanation": [
+            "Qad comes before both the past and the present verb: قَدْ قَامَ and قَدْ يَقُومُ.",
+            "The sīn and sawfa come only before the present verb and point to the future: سَيَقُولُ and سَوْفَ تَعْلَمُونَ.",
+            "The feminine tā' with sukūn comes only at the end of the past verb: قَامَتْ هِنْدٌ.",
+            "The particle is known by having no sign at all. Teachers compare it to the three letters ح ج خ: khā' has a dot above, jīm has a dot below, and ḥā' is known by having no dot."
+          ],
+          "terms": [
+            {
+              "ar": "قَدْ",
+              "en": "a particle before past and present verbs"
+            },
+            {
+              "ar": "السِّين",
+              "en": "the sīn of the future, before present verbs"
+            },
+            {
+              "ar": "سَوْفَ",
+              "en": "'will', before present verbs"
+            },
+            {
+              "ar": "تَاءُ التَّأْنِيثِ السَّاكِنَة",
+              "en": "the feminine tā' with sukūn, after past verbs"
+            }
+          ],
+          "examples": [
+            {
+              "ar": "قَدْ أَفْلَحَ",
+              "en": "He has indeed succeeded.",
+              "note": "أَفْلَحَ is a verb because qad comes before it."
+            },
+            {
+              "ar": "سَيَقُولُ",
+              "en": "He will say.",
+              "note": "يَقُولُ is a verb because of the sīn."
+            },
+            {
+              "ar": "قَامَتْ",
+              "en": "She stood.",
+              "note": "قَامَ is a verb because of the feminine tā' with sukūn."
+            },
+            {
+              "ar": "هَلْ",
+              "en": "(question particle)",
+              "note": "A particle: it takes no sign of the noun or the verb."
+            }
+          ],
+          "quiz": [
+            {
+              "prompt": "The sīn (as in سَيَقُولُ) comes before which kind of verb?",
+              "options": [
+                "Past only",
+                "Present only",
+                "Both past and present",
+                "Command"
+              ],
+              "answer": 1,
+              "explanation": "The sīn and sawfa only come before the present verb."
+            },
+            {
+              "prompt": "The feminine tā' with sukūn is a sign of which verb?",
+              "options": [
+                "The past verb",
+                "The present verb",
+                "The command verb",
+                "All verbs"
+              ],
+              "answer": 0,
+              "explanation": "As in قَامَتْ."
+            },
+            {
+              "prompt": "What kind of word is هَلْ?",
+              "options": [
+                "Noun",
+                "Verb",
+                "Particle"
+              ],
+              "answer": 2,
+              "explanation": "It accepts no sign of the noun or the verb."
+            },
+            {
+              "prompt": "Which sign can come before both past and present verbs?",
+              "options": [
+                "Sawfa",
+                "The sīn",
+                "Qad",
+                "Tanwīn"
+              ],
+              "answer": 2,
+              "explanation": "قَدْ قَامَ and قَدْ يَقُومُ."
+            }
+          ],
+          "minutes": 10
+        }
+      ]
+    },
+    {
+      "titleAr": "الْإِعْرَابُ",
+      "titleEn": "Iʿrāb",
+      "lessons": [
+        {
+          "id": "l1-04",
+          "titleAr": "بَابُ الْإِعْرَابِ",
+          "titleEn": "Iʿrāb and its four kinds",
+          "matn": [
+            {
+              "ar": "بَابُ الْإِعْرَابِ",
+              "en": "Chapter on iʿrāb",
+              "heading": true
+            },
+            {
+              "ar": "الْإِعْرَابُ هُوَ تَغْيِيرُ أَوَاخِرِ الْكَلِمِ لِاخْتِلَافِ الْعَوَامِلِ الدَّاخِلَةِ عَلَيْهَا لَفْظًا أَوْ تَقْدِيرًا.",
+              "en": "Iʿrāb is the change of the endings of words because of the different governing words that come before them, either visibly or by estimation."
+            },
+            {
+              "ar": "وَأَقْسَامُهُ أَرْبَعَةٌ: رَفْعٌ، وَنَصْبٌ، وَخَفْضٌ، وَجَزْمٌ.",
+              "en": "Its kinds are four: rafʿ, naṣb, khafḍ and jazm."
+            },
+            {
+              "ar": "فَلِلْأَسْمَاءِ مِنْ ذَلِكَ الرَّفْعُ، وَالنَّصْبُ، وَالْخَفْضُ، وَلَا جَزْمَ فِيهَا.",
+              "en": "Of these, nouns take rafʿ, naṣb and khafḍ, and there is no jazm in them."
+            },
+            {
+              "ar": "وَلِلْأَفْعَالِ مِنْ ذَلِكَ الرَّفْعُ، وَالنَّصْبُ، وَالْجَزْمُ، وَلَا خَفْضَ فِيهَا.",
+              "en": "And verbs take rafʿ, naṣb and jazm, and there is no khafḍ in them."
+            }
+          ],
+          "explanation": [
+            "Iʿrāb is the heart of Arabic grammar. The ending of a word changes depending on the word that governs it (the ʿāmil).",
+            "Look at زَيْد in three sentences: جَاءَ زَيْدٌ (rafʿ), رَأَيْتُ زَيْدًا (naṣb), مَرَرْتُ بِزَيْدٍ (khafḍ). The word is the same; only its ending changes.",
+            "Sometimes the change cannot be seen or heard, as in الْفَتَى, which ends in an alif that cannot carry a vowel. Then we say the iʿrāb is estimated (taqdīran).",
+            "There are four kinds. Rafʿ and naṣb are shared by nouns and verbs. Khafḍ is only for nouns. Jazm is only for verbs: يَقُومُ (rafʿ), لَنْ يَقُومَ (naṣb), لَمْ يَقُمْ (jazm)."
+          ],
+          "terms": [
+            {
+              "ar": "الْإِعْرَاب",
+              "en": "change of a word's ending caused by its governor"
+            },
+            {
+              "ar": "الْعَامِل",
+              "en": "governor: the word that causes the change"
+            },
+            {
+              "ar": "لَفْظًا",
+              "en": "visibly, in pronunciation"
+            },
+            {
+              "ar": "تَقْدِيرًا",
+              "en": "by estimation, when the change cannot appear"
+            },
+            {
+              "ar": "الرَّفْع، النَّصْب، الْخَفْض، الْجَزْم",
+              "en": "the four kinds of iʿrāb"
+            }
+          ],
+          "examples": [
+            {
+              "ar": "جَاءَ زَيْدٌ",
+              "en": "Zayd came.",
+              "note": "زَيْدٌ is in rafʿ."
+            },
+            {
+              "ar": "رَأَيْتُ زَيْدًا",
+              "en": "I saw Zayd.",
+              "note": "زَيْدًا is in naṣb."
+            },
+            {
+              "ar": "لَمْ يَقُمْ",
+              "en": "He did not stand.",
+              "note": "يَقُمْ is in jazm because of lam."
+            },
+            {
+              "ar": "جَاءَ الْفَتَى",
+              "en": "The young man came.",
+              "note": "الْفَتَى is in rafʿ, but by estimation."
+            }
+          ],
+          "quiz": [
+            {
+              "prompt": "Which kinds of iʿrāb are shared by nouns and verbs?",
+              "options": [
+                "Rafʿ and naṣb",
+                "Naṣb and khafḍ",
+                "Khafḍ and jazm",
+                "Rafʿ and jazm"
+              ],
+              "answer": 0,
+              "explanation": "Nouns have no jazm and verbs have no khafḍ, so the shared ones are rafʿ and naṣb."
+            },
+            {
+              "prompt": "Which kind of iʿrāb is found only in nouns?",
+              "options": [
+                "Rafʿ",
+                "Naṣb",
+                "Khafḍ",
+                "Jazm"
+              ],
+              "answer": 2,
+              "explanation": "وَلَا خَفْضَ فِيهَا: verbs never take khafḍ."
+            },
+            {
+              "prompt": "Which kind of iʿrāb is found only in verbs?",
+              "options": [
+                "Rafʿ",
+                "Naṣb",
+                "Khafḍ",
+                "Jazm"
+              ],
+              "answer": 3,
+              "explanation": "وَلَا جَزْمَ فِيهَا: nouns never take jazm."
+            },
+            {
+              "prompt": "What is the iʿrāb of الْفَتَى in this sentence?",
+              "arabic": "جَاءَ الْفَتَى",
+              "options": [
+                "Rafʿ, visible",
+                "Rafʿ, by estimation",
+                "Naṣb, by estimation",
+                "It has no iʿrāb"
+              ],
+              "answer": 1,
+              "explanation": "It is the doer (rafʿ), but the final alif cannot show the ḍamma, so it is estimated."
+            }
+          ],
+          "minutes": 10
+        },
+        {
+          "id": "l1-05",
+          "titleAr": "عَلَامَاتُ الرَّفْعِ: الضَّمَّةُ",
+          "titleEn": "The signs of rafʿ: the ḍamma",
+          "matn": [
+            {
+              "ar": "بَابُ مَعْرِفَةِ عَلَامَاتِ الْإِعْرَابِ",
+              "en": "Chapter on knowing the signs of iʿrāb",
+              "heading": true
+            },
+            {
+              "ar": "لِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ، وَالْوَاوُ، وَالْأَلِفُ، وَالنُّونُ.",
+              "en": "Rafʿ has four signs: the ḍamma, the wāw, the alif and the nūn."
+            },
+            {
+              "ar": "فَأَمَّا الضَّمَّةُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي أَرْبَعَةِ مَوَاضِعَ:",
+              "en": "As for the ḍamma, it is a sign of rafʿ in four places:"
+            },
+            {
+              "ar": "فِي الِاسْمِ الْمُفْرَدِ، وَجَمْعِ التَّكْسِيرِ، وَجَمْعِ الْمُؤَنَّثِ السَّالِمِ، وَالْفِعْلِ الْمُضَارِعِ الَّذِي لَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ.",
+              "en": "in the singular noun, the broken plural, the sound feminine plural, and the present verb with nothing attached to its end."
+            }
+          ],
+          "explanation": [
+            "The ḍamma is the original sign of rafʿ. The wāw, alif and nūn stand in for it in special cases that come in later lessons.",
+            "1. The singular noun (al-ism al-mufrad): here 'singular' means not dual, not plural, and not one of the five special nouns. Example: جَاءَ زَيْدٌ.",
+            "2. The broken plural (jamʿ al-taksīr): a plural that changes the shape of the singular, like رِجَال from رَجُل. Example: جَاءَ الرِّجَالُ.",
+            "3. The sound feminine plural: a plural ending in -āt, like الْمُسْلِمَاتُ. Example: جَاءَتِ الْمُسْلِمَاتُ.",
+            "4. The present verb with nothing attached to its end: no alif of the dual, wāw of the plural, or yā' of the feminine, and no nūn of emphasis or nūn of the feminine plural. Example: يَضْرِبُ."
+          ],
+          "terms": [
+            {
+              "ar": "الِاسْمُ الْمُفْرَد",
+              "en": "singular noun (not dual or plural)"
+            },
+            {
+              "ar": "جَمْعُ التَّكْسِير",
+              "en": "broken plural"
+            },
+            {
+              "ar": "جَمْعُ الْمُؤَنَّثِ السَّالِم",
+              "en": "sound feminine plural (-āt)"
+            },
+            {
+              "ar": "الْفِعْلُ الْمُضَارِع",
+              "en": "present verb"
+            }
+          ],
+          "examples": [
+            {
+              "ar": "جَاءَ زَيْدٌ",
+              "en": "Zayd came.",
+              "note": "Singular noun, rafʿ with ḍamma."
+            },
+            {
+              "ar": "جَاءَ الرِّجَالُ",
+              "en": "The men came.",
+              "note": "Broken plural, rafʿ with ḍamma."
+            },
+            {
+              "ar": "جَاءَتِ الْمُسْلِمَاتُ",
+              "en": "The Muslim women came.",
+              "note": "Sound feminine plural, rafʿ with ḍamma."
+            },
+            {
+              "ar": "يَضْرِبُ",
+              "en": "He strikes.",
+              "note": "Present verb with nothing attached, rafʿ with ḍamma."
+            }
+          ],
+          "quiz": [
+            {
+              "prompt": "How many signs does rafʿ have?",
+              "options": [
+                "Two",
+                "Three",
+                "Four",
+                "Five"
+              ],
+              "answer": 2,
+              "explanation": "The ḍamma, the wāw, the alif and the nūn."
+            },
+            {
+              "prompt": "Which is the original sign of rafʿ?",
+              "options": [
+                "The wāw",
+                "The ḍamma",
+                "The alif",
+                "The nūn"
+              ],
+              "answer": 1,
+              "explanation": "The others stand in for the ḍamma in special cases."
+            },
+            {
+              "prompt": "What kind of word is الرِّجَالُ here?",
+              "arabic": "جَاءَ الرِّجَالُ",
+              "options": [
+                "Singular noun",
+                "Broken plural",
+                "Sound feminine plural",
+                "Present verb"
+              ],
+              "answer": 1,
+              "explanation": "رِجَال changes the shape of the singular رَجُل."
+            },
+            {
+              "prompt": "Is يَكْتُبُونَ in rafʿ with a ḍamma?",
+              "arabic": "يَكْتُبُونَ",
+              "options": [
+                "Yes, it is a present verb",
+                "No, because the wāw of the plural is attached to its end",
+                "No, because it is a noun",
+                "No, because it is in jazm"
+              ],
+              "answer": 1,
+              "explanation": "Something is attached to its end, so the ḍamma is not its sign. You will meet its sign (the nūn) later."
+            }
+          ],
+          "minutes": 15
+        }
+      ]
+    }
+  ]
+}

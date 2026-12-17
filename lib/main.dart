@@ -2,7 +2,8 @@ import 'package:material_ui/material_ui.dart';
 
 import 'data/app_state.dart';
 import 'data/content_repository.dart';
-import 'screens/home_screen.dart';
+import 'screens/catalog_screen.dart';
+import 'theme/app_theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -24,34 +25,8 @@ class ArabicCourseApp extends StatelessWidget {
         title: 'Classical Arabic',
         debugShowCheckedModeBanner: false,
         theme: buildTheme(Brightness.light),
-        darkTheme: buildTheme(Brightness.dark),
-        home: const HomeScreen(),
+        home: const CatalogScreen(),
       ),
     );
   }
-}
-
-ThemeData buildTheme(Brightness brightness) {
-  final scheme = ColorScheme.fromSeed(
-    seedColor: const Color(0xFF1F5E4E), // deep green
-    brightness: brightness,
-  );
-  final light = brightness == Brightness.light;
-  return ThemeData(
-    colorScheme: scheme,
-    scaffoldBackgroundColor: light ? const Color(0xFFF8F4EA) : null,
-    cardTheme: CardThemeData(
-      elevation: 0,
-      color: light ? Colors.white : scheme.surfaceContainerHigh,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(14),
-        side: BorderSide(color: scheme.outlineVariant),
-      ),
-      margin: EdgeInsets.zero,
-    ),
-    appBarTheme: AppBarTheme(
-      backgroundColor: light ? const Color(0xFFF8F4EA) : null,
-      scrolledUnderElevation: 1,
-    ),
-  );
 }

@@ -7,13 +7,15 @@ void main() {
 
   test('all content files load and are consistent', () async {
     final content = await CourseContent.load();
-    expect(content.levels.map((l) => l.number), [0, 1, 2, 3, 4, 5]);
-    final level1 = content.levels.firstWhere((l) => l.number == 1);
-    expect(level1.lessons, isNotEmpty);
+    expect(content.courses.first.id, 'lamiyya');
+    expect(content.courses.first.featured, isTrue);
+    expect(content.course('lamiyya').lessons, isNotEmpty);
+    expect(content.course('ajurrumiyya').lessons, hasLength(5));
 
     final ids = <String>{};
-    for (final level in content.levels) {
-      for (final lesson in level.lessons) {
+    for (final course in content.courses) {
+      expect(course.colors, hasLength(2), reason: course.id);
+      for (final lesson in course.lessons) {
         expect(ids.add(lesson.id), isTrue, reason: 'duplicate ${lesson.id}');
         expect(lesson.matn, isNotEmpty, reason: lesson.id);
         for (final q in lesson.quiz) {
@@ -26,7 +28,21 @@ void main() {
         }
       }
     }
-    expect(content.sources, isNotEmpty);
+    // Every verse of the Lamiyya has both halves and ends in the rhyme lam.
+    for (final lesson in content.course('lamiyya').lessons) {
+      for (final line in lesson.matn) {
+        expect(line.isVerse, isTrue, reason: line.ar);
+        expect(
+          stripHarakat(line.ar2!).endsWith('لا'),
+          isTrue,
+          reason: line.ar2,
+        );
+      }
+    }
+    expect(
+      content.sources.map((s) => s.titleEn),
+      containsAll(['Lāmiyyat al-Afʿāl', 'Al-Muqaddima al-Ajurrumiyya']),
+    );
   });
 
   test('stripHarakat removes vowel marks only', () {
