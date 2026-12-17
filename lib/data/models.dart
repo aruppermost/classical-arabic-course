@@ -6,6 +6,7 @@ class Course {
   Course({
     required this.id,
     required this.track,
+    required this.stage,
     required this.levelLabel,
     required this.titleAr,
     required this.titleEn,
@@ -20,6 +21,9 @@ class Course {
 
   final String id;
   final String track;
+
+  /// Beginner, Intermediate or Advanced: where it sits on the learning path.
+  final String stage;
   final String levelLabel;
   final String titleAr;
   final String titleEn;
@@ -46,6 +50,7 @@ class Course {
   ) => Course(
     id: json['id'] as String,
     track: json['track'] as String? ?? '',
+    stage: json['stage'] as String? ?? 'Beginner',
     levelLabel: json['levelLabel'] as String? ?? '',
     titleAr: json['titleAr'] as String,
     titleEn: json['titleEn'] as String,

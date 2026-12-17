@@ -42,11 +42,11 @@ void main() {
       tester,
     ) async {
       await pumpApp(tester, size);
-      expect(find.text('Your current focus'), findsOneWidget);
-      expect(find.text('Lāmiyyat al-Afʿāl'), findsWidgets);
+      expect(find.text('Your learning path'), findsOneWidget);
+      expect(find.text('Beginner'), findsOneWidget);
       expect(tester.takeException(), isNull);
 
-      await tapText(tester, find.text('View curriculum'));
+      await tapText(tester, find.text('Lāmiyyat al-Afʿāl'));
       await tester.scrollUntilVisible(
         find.text('Course content'),
         200,

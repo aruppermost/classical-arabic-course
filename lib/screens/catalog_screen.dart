@@ -22,8 +22,11 @@ class CatalogScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
     final courses = state.content.courses;
-    final featured = courses.where((c) => c.featured).toList();
-    final others = courses.where((c) => !c.featured).toList();
+    const stages = [
+      ('Beginner', 'Start here if you are new to Arabic.'),
+      ('Intermediate', 'Complete the grammar and learn how verbs are built.'),
+      ('Advanced', 'The great texts, studied in depth.'),
+    ];
 
     return Scaffold(
       appBar: AppBar(
@@ -74,42 +77,96 @@ class CatalogScreen extends StatelessWidget {
         padding: const EdgeInsets.only(bottom: 40),
         children: [
           const _Hero(),
-          if (featured.isNotEmpty) ...[
-            const Bounded(
-              child: SectionTitle(
-                'Your current focus',
-                icon: Icons.star_rounded,
+          const Bounded(
+            child: SectionTitle(
+              'Your learning path',
+              icon: Icons.route_outlined,
+            ),
+          ),
+          const Bounded(
+            child: Text(
+              'The courses are in the order a newcomer to Arabic should take '
+              'them, from the first steps to the advanced texts.',
+              style: TextStyle(color: AppColors.muted, fontSize: 15),
+            ),
+          ),
+          for (final (i, (stage, blurb)) in stages.indexed)
+            if (courses.any((c) => c.stage == stage)) ...[
+              Bounded(
+                child: _StageHeader(number: i + 1, name: stage, blurb: blurb),
+              ),
+              Bounded(
+                child: LayoutBuilder(
+                  builder: (context, box) {
+                    final cols = box.maxWidth > 1000
+                        ? 3
+                        : box.maxWidth > 620
+                        ? 2
+                        : 1;
+                    const gap = 18.0;
+                    final w = (box.maxWidth - gap * (cols - 1)) / cols;
+                    return Wrap(
+                      spacing: gap,
+                      runSpacing: gap,
+                      children: [
+                        for (final c in courses.where((c) => c.stage == stage))
+                          SizedBox(
+                            width: w,
+                            child: CourseCard(course: c),
+                          ),
+                      ],
+                    );
+                  },
+                ),
+              ),
+            ],
+        ],
+      ),
+    );
+  }
+}
+
+class _StageHeader extends StatelessWidget {
+  const _StageHeader({
+    required this.number,
+    required this.name,
+    required this.blurb,
+  });
+
+  final int number;
+  final String name;
+  final String blurb;
+
+  static const _colors = [
+    AppColors.emerald,
+    Color(0xFFD9822B),
+    AppColors.coral,
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    final color = _colors[(number - 1) % _colors.length];
+    return Padding(
+      padding: const EdgeInsets.only(top: 26, bottom: 14),
+      child: Row(
+        children: [
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+            decoration: BoxDecoration(
+              color: color,
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: Text(
+              name,
+              style: const TextStyle(
+                color: Colors.white,
+                fontWeight: FontWeight.w800,
               ),
             ),
-            for (final c in featured)
-              Bounded(child: FeaturedCourseCard(course: c)),
-          ],
-          const Bounded(
-            child: SectionTitle('All courses', icon: Icons.school_outlined),
           ),
-          Bounded(
-            child: LayoutBuilder(
-              builder: (context, box) {
-                final cols = box.maxWidth > 1000
-                    ? 3
-                    : box.maxWidth > 620
-                    ? 2
-                    : 1;
-                const gap = 18.0;
-                final w = (box.maxWidth - gap * (cols - 1)) / cols;
-                return Wrap(
-                  spacing: gap,
-                  runSpacing: gap,
-                  children: [
-                    for (final c in others)
-                      SizedBox(
-                        width: w,
-                        child: CourseCard(course: c),
-                      ),
-                  ],
-                );
-              },
-            ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Text(blurb, style: Theme.of(context).textTheme.bodyLarge),
           ),
         ],
       ),
@@ -232,108 +289,6 @@ class _ContinueCard extends StatelessWidget {
             onPressed: () => openLesson(context, course, i),
           ),
         ],
-      ),
-    );
-  }
-}
-
-class FeaturedCourseCard extends StatelessWidget {
-  const FeaturedCourseCard({super.key, required this.course});
-
-  final Course course;
-
-  @override
-  Widget build(BuildContext context) {
-    final state = AppScope.of(context);
-    final text = Theme.of(context).textTheme;
-    final started = state.hasStarted(course);
-    final details = Padding(
-      padding: const EdgeInsets.all(22),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Wrap(
-            spacing: 8,
-            runSpacing: 6,
-            children: [
-              Pill(course.track),
-              const Pill(
-                'Current focus',
-                icon: Icons.bolt_rounded,
-                color: Color(0xFFFFE9D6),
-                textColor: Color(0xFFB2431B),
-              ),
-            ],
-          ),
-          const SizedBox(height: 12),
-          Text(course.titleEn, style: text.headlineSmall),
-          const SizedBox(height: 4),
-          Text(
-            course.author,
-            style: text.bodyMedium?.copyWith(color: AppColors.muted),
-          ),
-          const SizedBox(height: 10),
-          Text(course.subtitle, style: text.bodyLarge),
-          const SizedBox(height: 14),
-          _Stats(course: course),
-          const SizedBox(height: 16),
-          if (started) ...[
-            ProgressLine(value: state.courseProgress(course)),
-            const SizedBox(height: 16),
-          ],
-          Wrap(
-            spacing: 12,
-            runSpacing: 10,
-            children: [
-              FilledButton(
-                onPressed: () =>
-                    openLesson(context, course, state.resumeIndex(course)),
-                child: Text(started ? 'Continue course' : 'Start course'),
-              ),
-              OutlinedButton(
-                onPressed: () => openCourse(context, course),
-                child: const Text('View curriculum'),
-              ),
-            ],
-          ),
-        ],
-      ),
-    );
-    return Card(
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: () => openCourse(context, course),
-        child: LayoutBuilder(
-          builder: (context, box) {
-            if (box.maxWidth < 760) {
-              return Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  CourseCover(course: course, height: 170),
-                  details,
-                ],
-              );
-            }
-            return IntrinsicHeight(
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  SizedBox(
-                    width: box.maxWidth * .42,
-                    child: CourseCover(
-                      course: course,
-                      titleSize: 46,
-                      radius: 0,
-                      height: null,
-                    ),
-                  ),
-                  Expanded(child: details),
-                ],
-              ),
-            );
-          },
-        ),
       ),
     );
   }

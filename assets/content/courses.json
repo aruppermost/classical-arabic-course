@@ -1,31 +1,9 @@
 {
   "courses": [
     {
-      "id": "lamiyya",
-      "track": "Morphology (ṣarf)",
-      "levelLabel": "Ṣarf · Level 1",
-      "titleAr": "لَامِيَّةُ الْأَفْعَالِ",
-      "titleEn": "Lāmiyyat al-Afʿāl",
-      "author": "Ibn Mālik (d. 672 AH)",
-      "subtitle": "Master the patterns of the Arabic verb with Ibn Mālik's classic poem.",
-      "descriptionEn": "Ibn Mālik's poem on the morphology of the verb: the patterns of the past tense, how the present tense is formed, and the nouns built from verbs. Each lesson takes one or two verses, with full harakat, a translation, a clear explanation and a short quiz.",
-      "whatYouLearn": [
-        "Read and memorise the verses with correct harakat",
-        "Recognise the four patterns of the bare verb",
-        "Form the present tense of faʿula and faʿila verbs",
-        "Use the terms of ṣarf: fāʾ, ʿayn, lām, mujarrad"
-      ],
-      "featured": true,
-      "file": "lamiyya_afal.json",
-      "colors": [
-        "#7A3B1F",
-        "#C2702E"
-      ]
-    },
-    {
       "id": "foundations",
       "track": "Foundations",
-      "levelLabel": "Level 0",
+      "levelLabel": "Step 1 · Foundations",
       "titleAr": "التَّمْهِيد",
       "titleEn": "Foundations",
       "author": "",
@@ -36,12 +14,14 @@
       "colors": [
         "#3E5C76",
         "#748CAB"
-      ]
+      ],
+      "stage": "Beginner",
+      "featured": false
     },
     {
       "id": "ajurrumiyya",
       "track": "Grammar (naḥw)",
-      "levelLabel": "Naḥw · Level 1",
+      "levelLabel": "Step 2 · Grammar",
       "titleAr": "الآجُرُّومِيَّة",
       "titleEn": "Al-Ajurrumiyya",
       "author": "Ibn Ājurrūm (d. 723 AH)",
@@ -57,12 +37,14 @@
       "colors": [
         "#1F5E4E",
         "#3B8B6E"
-      ]
+      ],
+      "stage": "Beginner",
+      "featured": false
     },
     {
       "id": "mutammimat",
       "track": "Grammar (naḥw)",
-      "levelLabel": "Naḥw · Level 2",
+      "levelLabel": "Step 3 · Grammar",
       "titleAr": "مُتَمِّمَةُ الآجُرُّومِيَّة",
       "titleEn": "Mutammimat al-Ajurrumiyya",
       "author": "Al-Ḥaṭṭāb (d. 954 AH)",
@@ -73,12 +55,37 @@
       "colors": [
         "#2F4858",
         "#33658A"
-      ]
+      ],
+      "stage": "Intermediate",
+      "featured": false
+    },
+    {
+      "id": "lamiyya",
+      "track": "Morphology (ṣarf)",
+      "levelLabel": "Step 4 · Morphology",
+      "titleAr": "لَامِيَّةُ الْأَفْعَالِ",
+      "titleEn": "Lāmiyyat al-Afʿāl",
+      "author": "Ibn Mālik (d. 672 AH)",
+      "subtitle": "Master the patterns of the Arabic verb with Ibn Mālik's classic poem.",
+      "descriptionEn": "Ibn Mālik's poem on the morphology of the verb: the patterns of the past tense, how the present tense is formed, and the nouns built from verbs. Each lesson takes one or two verses, with full harakat, a translation, a clear explanation and a short quiz.",
+      "whatYouLearn": [
+        "Read and memorise the verses with correct harakat",
+        "Recognise the four patterns of the bare verb",
+        "Form the present tense of faʿula and faʿila verbs",
+        "Use the terms of ṣarf: fāʾ, ʿayn, lām, mujarrad"
+      ],
+      "featured": false,
+      "file": "lamiyya_afal.json",
+      "colors": [
+        "#7A3B1F",
+        "#C2702E"
+      ],
+      "stage": "Intermediate"
     },
     {
       "id": "qatr",
       "track": "Grammar (naḥw)",
-      "levelLabel": "Naḥw · Level 3",
+      "levelLabel": "Step 5 · Grammar",
       "titleAr": "قَطْرُ النَّدَى",
       "titleEn": "Qatr al-Nada",
       "author": "Ibn Hishām (d. 761 AH)",
@@ -89,12 +96,14 @@
       "colors": [
         "#5B3758",
         "#8E5572"
-      ]
+      ],
+      "stage": "Intermediate",
+      "featured": false
     },
     {
       "id": "shudhur",
       "track": "Grammar (naḥw)",
-      "levelLabel": "Naḥw · Level 4",
+      "levelLabel": "Step 6 · Grammar",
       "titleAr": "شُذُورُ الذَّهَب",
       "titleEn": "Shudhur al-Dhahab",
       "author": "Ibn Hishām (d. 761 AH)",
@@ -105,12 +114,14 @@
       "colors": [
         "#8A6D1E",
         "#B8962E"
-      ]
+      ],
+      "stage": "Advanced",
+      "featured": false
     },
     {
       "id": "alfiyya",
       "track": "Grammar (naḥw)",
-      "levelLabel": "Naḥw · Level 5",
+      "levelLabel": "Step 7 · Grammar",
       "titleAr": "الأَلْفِيَّة",
       "titleEn": "Alfiyya with Ibn Aqil",
       "author": "Ibn Mālik, comm. Ibn ʿAqīl",
@@ -121,7 +132,9 @@
       "colors": [
         "#22333B",
         "#5E503F"
-      ]
+      ],
+      "stage": "Advanced",
+      "featured": false
     }
   ]
 }

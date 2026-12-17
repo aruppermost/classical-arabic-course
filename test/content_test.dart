@@ -7,8 +7,21 @@ void main() {
 
   test('all content files load and are consistent', () async {
     final content = await CourseContent.load();
-    expect(content.courses.first.id, 'lamiyya');
-    expect(content.courses.first.featured, isTrue);
+    // Catalogue order is the learning path for a newcomer.
+    expect(content.courses.map((c) => c.id), [
+      'foundations',
+      'ajurrumiyya',
+      'mutammimat',
+      'lamiyya',
+      'qatr',
+      'shudhur',
+      'alfiyya',
+    ]);
+    expect(content.courses.map((c) => c.stage).toSet(), {
+      'Beginner',
+      'Intermediate',
+      'Advanced',
+    });
     expect(content.course('lamiyya').lessons, isNotEmpty);
     expect(content.course('ajurrumiyya').lessons, hasLength(5));
 
